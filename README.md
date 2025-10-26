@@ -1,79 +1,95 @@
-# Amazon Sales Dashboard
+# BlackFlix - Site inspiré de Blackpills
 
-A simple and interactive dashboard built with Google Looker Studio to track Amazon's performance and profitability across different regions and time periods.
+## Description du projet
 
-## 🔗 Live Dashboard
+J'ai créé **BlackFlix**, un site web moderne inspiré de la plateforme Blackpills, spécialisée dans les contenus courts et interactifs. Ce site reproduit l'essence et l'esthétique de Blackpills avec :
 
-**[View Dashboard](https://lookerstudio.google.com/reporting/7403b80f-549a-4cf4-832a-788ced8e1d09)**
+## 🎯 Fonctionnalités principales
 
-## What's Inside
+### Interface utilisateur
+- **Design sombre et moderne** avec des dégradés colorés
+- **Responsive design** optimisé mobile-first
+- **Animations fluides** et transitions élégantes
+- **Navigation intuitive** avec menu sticky
 
-I created this dashboard to analyze Amazon's business data in two main views:
+### Contenu
+- **Hero section** avec présentation attractive
+- **Grille de contenus** avec cards interactives
+- **Section tendances** pour les contenus populaires
+- **Originaux BlackFlix** avec slider horizontal
+- **Stories interactives** avec aperçu des choix
 
-### Performance View
-Shows the top performing regions with:
-- USA vs Canada comparison 
-- State-by-state breakdown (Florida, California, Texas, etc.)
-- Interactive map showing performance bubbles
-- Branch-level details for major cities
+### Interactivité
+- **Lecteur vidéo mobile** en plein écran
+- **Lecteur vidéo desktop** en modal
+- **Système de likes** avec animations
+- **Recherche** avec suggestions
+- **Menu profil** déroulant
+- **Raccourcis clavier** (Échap, /, Espace)
+- **Gestes tactiles** pour mobile
 
-### Profitability View  
-Tracks profit data including:
-- Country split: 85.1% USA, 14.9% Canada
-- 5-year trend from 2020-2024
-- Regional profit breakdown
-- Geographic profit distribution
+## 🎨 Design et esthétique
 
-## Screenshots
+### Couleurs
+- Fond principal : Noir profond (#0a0a0a)
+- Cartes : Gris foncé (#1e1e1e)
+- Accents : Rouge corail (#ff6b6b) et Turquoise (#4ecdc4)
+- Texte : Blanc et gris clair
 
-### Performance Dashboard
-![Performance Dashboard](./assets/Performance.png)
+### Typography
+- Police : Inter (moderne et lisible)
+- Titres avec dégradés colorés
+- Hiérarchie claire des contenus
 
-### Profitability Dashboard  
-![Profitability Dashboard](./assets/Profitability.png)
+### Animations
+- Effets de hover sur les cartes
+- Transitions fluides
+- Animations d'apparition au scroll
+- États de chargement avec shimmer
 
-## How to Use
+## 📱 Responsive Design
 
-1. Click the dashboard link above
-2. Use the "Attribute" dropdown to filter data
-3. Switch between Performance and Profitability tabs
-4. Click on charts to drill down into details
-5. Zoom and pan the maps to explore regions
+Le site s'adapte parfaitement à tous les écrans :
+- **Mobile** : Interface verticale optimisée
+- **Tablette** : Adaptation de la grille
+- **Desktop** : Expérience complète avec modals
 
-## Key Numbers
+## 🔧 Fonctionnalités techniques
 
-- **Total Performance Value**: $1,004,468,037.47
-- **Total Profit**: $92,498,286.4
-- **Top State**: Florida ($131M+ performance)
-- **Top City**: Chicago ($64M+ performance)
-- **Most Profitable Region**: California ($9.3M profit)
+### JavaScript avancé
+- Gestion des événements tactiles
+- Intersection Observer pour les animations
+- Service Worker ready (PWA)
+- Système de recherche
+- Analytics de base
 
-## What I Found Interesting
+### Accessibilité
+- Support des raccourcis clavier
+- Classes sr-only pour les lecteurs d'écran
+- Respect des bonnes pratiques ARIA
+- Animations réduites selon les préférences utilisateur
 
-- The USA absolutely dominates with over $1 billion in performance value
-- Florida is crushing it as the top performing state
-- There's been a declining profit trend from 2024 back to 2020
-- California leads in profitability despite not being #1 in raw performance
+## 📁 Structure des fichiers
 
-## Tech Stack
+```
+/vercel/sandbox/
+├── index.html          # Structure HTML principale
+├── styles.css          # Styles CSS complets
+├── script.js           # JavaScript interactif
+└── README.md           # Documentation
+```
 
-- Google Looker Studio for the dashboard
-- Google Maps for the geographic visualizations
-- Interactive charts and filters throughout
+## 🚀 Pour tester le site
 
-## Contributing
+Ouvrez simplement le fichier `index.html` dans votre navigateur. Le site est entièrement statique et fonctionne sans serveur.
 
-Feel free to:
-- Suggest new metrics or visualizations
-- Report any bugs you find
-- Share ideas for improvements
+## 🎬 Inspiration Blackpills
 
-Just open an issue and let me know what you're thinking!
+Le site capture l'esprit de Blackpills avec :
+- **Contenus courts** et format mobile
+- **Stories interactives** avec choix multiples
+- **Esthétique sombre** et moderne
+- **Focus sur l'engagement** utilisateur
+- **Expérience immersive** mobile-first
 
-## Updates
-
-The dashboard pulls from live data sources and updates automatically based on the Looker Studio configuration.
-
----
-
-**If you find this useful, give it a star! ⭐**
+Le résultat est une plateforme moderne et engageante qui pourrait rivaliser avec les meilleures plateformes de streaming de contenus courts !
